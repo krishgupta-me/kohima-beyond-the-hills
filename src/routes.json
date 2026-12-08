@@ -1,0 +1,12 @@
+{
+  "/": ["Beyond the Hills", "Meet Kohima through its hillside city, living cultures, trails and places of remembrance.", "city"],
+  "/discover": ["Discover Kohima", "Search the hills, villages, landmarks and markets around Kohima.", "city"],
+  "/experiences": ["Experiences in Kohima", "Find an experience around Kohima, from a city market morning to a day on the trails.", "valley"],
+  "/culture": ["Culture & Stories", "Read about Kohima’s living cultures, craft, food, city life and places of remembrance.", "festival"],
+  "/map": ["Explore the Map", "Explore Kohima and its surroundings on an interactive destination map.", "khonoma"],
+  "/visit": ["Plan Your Visit", "Find official visitor information for permits, transport, accessibility and assistance.", "city"],
+  "/planner": ["Build Your Itinerary", "Create, edit and share a one-to-seven-day itinerary around Kohima.", "valley"],
+  "/saved": ["Saved Places", "Find the places you have bookmarked for your Kohima journey.", "city"],
+  "/credits": ["Sources & Photography", "Read the source and photography register for Beyond the Hills.", "city"],
+  "/privacy": ["Privacy", "Learn how Beyond the Hills stores saved places and itineraries in your browser.", "city"]
+}

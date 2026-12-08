@@ -1,0 +1,460 @@
+[
+  {
+    "slug": "kohima",
+    "name": "Kohima city",
+    "category": "City",
+    "area": "Kohima ridge",
+    "zone": "city",
+    "level": "Easy",
+    "coordinates": [
+      25.66667,
+      94.11944
+    ],
+    "images": [
+      "city",
+      "city-street",
+      "city-close"
+    ],
+    "description": "A capital built along ridges, where a turn in the road can open up a whole new view of the city.",
+    "context": "Kohima is Nagaland’s capital. Give yourself time to see how the city fits the terrain, from its winding roads and hillside neighbourhoods to the views from Bara Basti, also known as Kohima Village.",
+    "things": [
+      "Walk a short stretch of the ridge and stop for a meal in town.",
+      "Pair the city with time at the State Museum or the War Cemetery."
+    ],
+    "practical": "Kohima is a useful base for separate outings to Kisama, Khonoma and the southern trailheads. Allow time for hilly roads and traffic.",
+    "care": "Ask before photographing people and homes. Keep footpaths, shop entrances and residential lanes clear.",
+    "related": [
+      "nagaland-state-museum",
+      "kohima-markets",
+      "kohima-war-cemetery"
+    ],
+    "sources": [
+      [
+        "Kohima district administration",
+        "https://kohima.nic.in/"
+      ],
+      [
+        "Incredible India city guide",
+        "https://www.incredibleindia.gov.in/en/nagaland/kohima"
+      ],
+      [
+        "Mapped city location",
+        "https://commons.wikimedia.org/wiki/Category:Kohima"
+      ]
+    ]
+  },
+  {
+    "slug": "dzukou-valley",
+    "name": "Dzükou Valley",
+    "category": "Nature",
+    "area": "Nagaland–Manipur border",
+    "zone": "south",
+    "level": "Strenuous",
+    "coordinates": [
+      25.553329,
+      94.067065
+    ],
+    "images": [
+      "valley",
+      "valley-trail"
+    ],
+    "description": "A high valley of rounded green ridges and winding streams, reached on foot from the hills south of Kohima.",
+    "context": "Dzükou lies across the Nagaland–Manipur border. The plant cover and the contours of the valley are part of its character, and the view changes as you move between the ridges.",
+    "things": [
+      "Arrange a trek via a locally confirmed trailhead and check the return plan.",
+      "Leave time to stop at viewpoints and see the valley in changing light."
+    ],
+    "practical": "Ask a local guide about current access from Viswema or Jakhama, weather, trail condition and any overnight arrangements before setting out. The map marks the valley, and trailheads are separate.",
+    "care": "Stay on established paths, avoid fires, pack out all waste and leave plants in place.",
+    "related": [
+      "japfu-peak",
+      "kisama"
+    ],
+    "sources": [
+      [
+        "Kohima district places of interest",
+        "https://kohima.nic.in/places-of-interest/"
+      ],
+      [
+        "Nagaland Tourism travel operators",
+        "https://tourism.nagaland.gov.in/travel-operators/"
+      ],
+      [
+        "Mapped valley location",
+        "https://en.wikipedia.org/wiki/Dzukou_Valley"
+      ]
+    ]
+  },
+  {
+    "slug": "khonoma",
+    "name": "Khonoma",
+    "category": "Villages",
+    "area": "West of Kohima",
+    "zone": "west",
+    "level": "Moderate",
+    "coordinates": [
+      25.65,
+      94.033
+    ],
+    "images": [
+      "khonoma",
+      "khonoma-detail"
+    ],
+    "description": "An Angami village set among terraced fields and forested hills, with a history of community-led conservation.",
+    "context": "In Khonoma, terraced paddy fields sit below the village and the forest rises around it. Local conservation efforts offer one way to understand how the community cares for this landscape.",
+    "things": [
+      "Arrange a village walk with a local guide.",
+      "Ask about opportunities to stay locally or see the terraces from a permitted viewpoint."
+    ],
+    "practical": "Plan a separate outing west of Kohima. Confirm village access, path surfaces and host availability before travelling.",
+    "care": "Follow village guidance and ask permission before entering homes, fields or any restricted area.",
+    "related": [
+      "kohima",
+      "dzukou-valley"
+    ],
+    "sources": [
+      [
+        "Kohima district places of interest",
+        "https://kohima.nic.in/places-of-interest/"
+      ],
+      [
+        "IUCN protected landscapes case study",
+        "https://portals.iucn.org/library/efiles/documents/2012-030.pdf"
+      ],
+      [
+        "Mapped village location",
+        "https://en.wikipedia.org/wiki/Khonoma"
+      ]
+    ]
+  },
+  {
+    "slug": "dzuleke",
+    "name": "Dzüleke",
+    "category": "Villages",
+    "area": "West of Kohima",
+    "zone": "west",
+    "level": "Moderate",
+    "coordinates": [
+      25.620556,
+      93.956703
+    ],
+    "images": [
+      "dzuleke"
+    ],
+    "description": "An Angami Naga village surrounded by forest and streams, with community-hosted stays.",
+    "context": "Dzüleke’s community conservation area protects the forest around the village. Local homestays offer time to learn how people care for and use the landscape.",
+    "things": [
+      "Arrange a village walk with your host or a local guide.",
+      "Ask about a homestay and a meal before you travel."
+    ],
+    "practical": "Arrange road transport and your return in advance. Ask your host about road conditions, path surfaces, meals and room availability.",
+    "care": "Follow village guidance around streams, forest paths and permission to photograph.",
+    "related": [
+      "khonoma",
+      "kohima"
+    ],
+    "sources": [
+      [
+        "Nagaland Tourism village guide",
+        "https://tourism.nagaland.gov.in/dzulekie-relax-in-the-lap-of-nature-eco-tourism-destination/"
+      ],
+      [
+        "Nagaland Tourism homestay directory",
+        "https://tourism.nagaland.gov.in/homestay/"
+      ],
+      [
+        "Nagaland Forest Department conservation register",
+        "https://forest.nagaland.gov.in/wp-content/uploads/2019/04/documentation-of-Community-Conserved-Areas-of-Nagaland-final.pdf#page=72"
+      ]
+    ]
+  },
+  {
+    "slug": "kisama",
+    "name": "Kisama Heritage Village",
+    "category": "Culture",
+    "area": "South of Kohima",
+    "zone": "south",
+    "level": "Easy",
+    "coordinates": [
+      25.61618,
+      94.11463
+    ],
+    "images": [
+      "kisama",
+      "festival",
+      "craft",
+      "rengma",
+      "food"
+    ],
+    "description": "The heritage village that hosts the Hornbill Festival and brings visitors into contact with distinct traditions from across Nagaland.",
+    "context": "Kisama sits between Kigwema and Phesama. During Hornbill, the programme brings together performances, food and makers from different communities. The site also houses a Second World War museum.",
+    "things": [
+      "Read the official festival programme before choosing a day.",
+      "Ask makers about the provenance of textiles and the communities associated with them."
+    ],
+    "practical": "Confirm current access and museum opening directly. Allow extra time for road travel and crowds during festival dates.",
+    "care": "Use the names given by performers and makers, and ask before taking close-up photographs.",
+    "related": [
+      "nagaland-state-museum",
+      "kohima-cathedral",
+      "dzukou-valley"
+    ],
+    "sources": [
+      [
+        "Kohima district tourism",
+        "https://kohima.nic.in/tourist-places/"
+      ],
+      [
+        "Nagaland Tourism event calendar",
+        "https://tourism.nagaland.gov.in/event-calendar/"
+      ],
+      [
+        "Mapped venue location",
+        "https://www.wikidata.org/wiki/Q112190712"
+      ]
+    ]
+  },
+  {
+    "slug": "kohima-war-cemetery",
+    "name": "Kohima War Cemetery",
+    "category": "Heritage",
+    "area": "Garrison Hill, Kohima",
+    "zone": "city",
+    "level": "Easy",
+    "coordinates": [
+      25.66768,
+      94.10336
+    ],
+    "images": [
+      "cemetery"
+    ],
+    "description": "A place of remembrance on Garrison Hill, where the Battle of Kohima was fought in 1944.",
+    "context": "The Commonwealth War Graves Commission maintains the cemetery. Its terraces occupy ground where fighting took place during the Second World War, including the former tennis court at the Deputy Commissioner’s residence.",
+    "things": [
+      "Read the CWGC’s site guide before your visit.",
+      "Allow time to walk the terraces quietly and read the memorial inscriptions."
+    ],
+    "practical": "The cemetery is terraced. Check the CWGC’s visiting information for access and plan with steps and slopes in mind.",
+    "care": "Keep conversation quiet and treat the graves and memorials with care. Follow posted guidance on photography.",
+    "related": [
+      "kohima-cathedral",
+      "nagaland-state-museum",
+      "kisama"
+    ],
+    "sources": [
+      [
+        "Incredible India cemetery guide",
+        "https://www.incredibleindia.gov.in/en/nagaland/kohima/kohima-war-cemetery"
+      ],
+      [
+        "CWGC site visit resource",
+        "https://www.cwgc.org/media/jggdl5do/india-kohima-site-visit-resource-v3.pdf"
+      ],
+      [
+        "OpenStreetMap cemetery geometry",
+        "https://www.openstreetmap.org/way/219480636"
+      ]
+    ]
+  },
+  {
+    "slug": "nagaland-state-museum",
+    "name": "Nagaland State Museum",
+    "category": "Culture",
+    "area": "Bayavü Hill, Kohima",
+    "zone": "city",
+    "level": "Easy",
+    "coordinates": [
+      25.6844,
+      94.10753
+    ],
+    "images": [
+      "museum"
+    ],
+    "description": "A collection of objects, textiles and everyday material culture from across Nagaland.",
+    "context": "Located in Bayavü Hill, the museum offers a starting point for recognising the diversity of communities represented in its collections.",
+    "things": [
+      "Read the labels for places and community names attached to individual objects.",
+      "Take time with the textiles and the objects made for everyday use."
+    ],
+    "practical": "Confirm opening, admission and any step-free route with the Department of Art and Culture before visiting.",
+    "care": "Follow the museum’s guidance on photography and handling.",
+    "related": [
+      "kisama",
+      "kohima",
+      "kohima-markets"
+    ],
+    "sources": [
+      [
+        "Incredible India museum guide",
+        "https://www.incredibleindia.gov.in/en/nagaland/kohima/nagaland-state-museum"
+      ],
+      [
+        "OpenStreetMap museum location",
+        "https://www.openstreetmap.org/node/4919091424"
+      ]
+    ]
+  },
+  {
+    "slug": "japfu-peak",
+    "name": "Japfü Peak",
+    "category": "Nature",
+    "area": "Barail Range",
+    "zone": "south",
+    "level": "Strenuous",
+    "coordinates": [
+      25.5975,
+      94.06667
+    ],
+    "images": [
+      "japfu"
+    ],
+    "description": "A high summit in the Barail Range south of Kohima, for visitors seeking a demanding outing.",
+    "context": "Japfü rises above the hills south of Kohima. The summit is a different objective from a visit to the nearby valley and calls for its own route and weather check.",
+    "things": [
+      "Consult a local operator about summit approaches and turnaround times.",
+      "Reserve an entire day and keep another plan for poor visibility."
+    ],
+    "practical": "Check access, guide arrangements and trail conditions locally. The map identifies the summit area and provides no walking route.",
+    "care": "Carry out waste and take extra care around vegetation. Turn back if weather or footing deteriorates.",
+    "related": [
+      "dzukou-valley",
+      "kisama"
+    ],
+    "sources": [
+      [
+        "Kohima district places of interest",
+        "https://kohima.nic.in/places-of-interest/"
+      ],
+      [
+        "Incredible India adventure guide",
+        "https://www.incredibleindia.gov.in/en/nagaland/kohima/experience-kohima"
+      ],
+      [
+        "Nagaland Tourism travel operators",
+        "https://tourism.nagaland.gov.in/travel-operators/"
+      ],
+      [
+        "Mapped summit location",
+        "https://en.wikipedia.org/wiki/Mount_Japf%C3%BC"
+      ]
+    ]
+  },
+  {
+    "slug": "kohima-cathedral",
+    "name": "Kohima Cathedral",
+    "category": "Heritage",
+    "area": "Aradura Hill, Kohima",
+    "zone": "city",
+    "level": "Easy",
+    "coordinates": [
+      25.6525,
+      94.1048
+    ],
+    "images": [
+      "cathedral"
+    ],
+    "description": "The Cathedral of Mary Help of Christians looks out over the city from Aradura Hill.",
+    "context": "The Diocese of Kohima records a peace memorial service held before the cathedral’s 1991 consecration. It remains an active place of worship.",
+    "things": [
+      "Look at how the building sits on the hill above the city.",
+      "Read the diocese’s account of the cathedral and its role in remembrance."
+    ],
+    "practical": "Confirm visiting arrangements, service times and access directly with the diocese.",
+    "care": "Visit quietly, follow the congregation’s lead and check before taking photographs indoors.",
+    "related": [
+      "kohima-war-cemetery",
+      "kohima",
+      "kisama"
+    ],
+    "sources": [
+      [
+        "Diocese of Kohima cathedral history",
+        "https://dioceseofkohima.org/cathedral/"
+      ],
+      [
+        "Incredible India cathedral guide",
+        "https://www.incredibleindia.gov.in/en/nagaland/kohima/cathedral-church"
+      ],
+      [
+        "Mapped church location",
+        "https://en.wikipedia.org/wiki/Mary_Help_of_Christians_Cathedral,_Kohima"
+      ]
+    ]
+  },
+  {
+    "slug": "kohima-markets",
+    "name": "Markets of Kohima",
+    "category": "Food",
+    "area": "Kohima neighbourhoods",
+    "zone": "city",
+    "level": "Easy",
+    "coordinates": [
+      25.676506,
+      94.104987
+    ],
+    "images": [
+      "city-close",
+      "market",
+      "food"
+    ],
+    "description": "Make time for produce, small shops and something to eat in the city’s everyday markets.",
+    "context": "Kohima’s market areas offer a glimpse into daily life. Central Market and BOC Market are places to ask about local produce and food, with stock and activity varying by day.",
+    "things": [
+      "Ask a vendor what is in season and how they use it.",
+      "Build in time for a meal nearby and ask about ingredients if you have dietary needs."
+    ],
+    "practical": "The marker represents the Naga Bazaar neighbourhood. Confirm the exact market location and hours locally.",
+    "care": "Ask before taking pictures, keep aisles clear and respect the pace of trade.",
+    "related": [
+      "kohima",
+      "nagaland-state-museum",
+      "kisama"
+    ],
+    "sources": [
+      [
+        "Incredible India city itinerary",
+        "https://www.incredibleindia.gov.in/en/nagaland/kohima/kohima-in-24-hours-places-to-visit"
+      ],
+      [
+        "Mapped Naga Bazaar neighbourhood",
+        "https://en.wikipedia.org/wiki/Naga_Bazaar_Ward"
+      ]
+    ]
+  },
+  {
+    "slug": "dimapur-airport",
+    "name": "Dimapur Airport",
+    "category": "Visitor services",
+    "area": "Chümoukedima district",
+    "zone": "gateway",
+    "level": "Easy",
+    "coordinates": [
+      25.88024,
+      93.77307
+    ],
+    "images": [
+      "airport"
+    ],
+    "description": "A gateway to Nagaland for travellers continuing to Kohima by road.",
+    "context": "Dimapur Airport serves Nagaland. Arrange the onward journey separately and allow road and arrival time before planning other stops.",
+    "things": [
+      "Confirm your flight with the airline.",
+      "Ask your accommodation or a licensed operator about the onward transfer."
+    ],
+    "practical": "Check official visitor information for permits and assistance, and confirm flight and road arrangements with your providers.",
+    "care": "Keep a copy of travel documents handy and use official resources for entry requirements.",
+    "related": [
+      "kohima"
+    ],
+    "sources": [
+      [
+        "Dimapur district tourist information",
+        "https://dimapur.nic.in/tourist-information/"
+      ],
+      [
+        "OpenStreetMap airport terminal",
+        "https://www.openstreetmap.org/way/462529695"
+      ]
+    ]
+  }
+]
