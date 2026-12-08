@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /saved
+Disallow: /planner
+Sitemap: https://krishgupta-me.github.io/kohima-beyond-the-hills/sitemap.xml
