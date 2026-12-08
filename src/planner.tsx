@@ -1,5 +1,5 @@
 import {useState,type FormEvent} from 'react';
-import {Link,useSearchParams} from 'react-router-dom';
+import {Link,useLocation,useNavigate,useSearchParams} from 'react-router-dom';
 import {journeyTrip} from './journeys';
 import {ArrowDown,ArrowUp,Download,Link2,Plus,Printer,Trash2} from 'lucide-react';
 import {categories,destinations,places,placeUrl,sitePath} from './data';
@@ -14,7 +14,10 @@ export function Planner() {
   const [preferences,setPreferences]=useState(defaults);
   const [params,setParams]=useSearchParams();
   const preset=journeyTrip(params.get('journey'));
-  const [shared,setShared]=useState(()=>{const value=new URLSearchParams(window.location.hash.slice(1)).get('trip');return value?decodeTrip(value):null;});
+  const {hash,pathname,search}=useLocation();
+  const navigate=useNavigate();
+  const shareCode=new URLSearchParams(hash.slice(1)).get('trip');
+  const shared=shareCode?decodeTrip(shareCode):null;
   const [shareUrl,setShareUrl]=useState('');
   const [leftOut,setLeftOut]=useState<string[]>([]);
   const [confirmReplace,setConfirmReplace]=useState(false);
@@ -75,8 +78,8 @@ export function Planner() {
     try {await navigator.clipboard.writeText(url.href);announce('Share link copied.');} catch {announce('The share link is ready to copy.');}
   }
   function importTrip(value:Trip) {
-    updateTrip(()=>value);setShared(null);
-    history.replaceState(history.state,'',location.pathname+location.search);
+    updateTrip(()=>value);
+    void navigate({pathname,search,hash:''},{replace:true});
     announce('Shared itinerary saved in this browser.');
   }
   function usePreset(value:Trip) {
